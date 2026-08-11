@@ -1,16 +1,16 @@
 ## Hi there 👋
 
-<!--
-**dwatsonlisd/dwatsonlisd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Mr. Watson, and I teach dual-credit English, Principles of Arts, Audio-Visual Technlogy, and Communications, and Game Programming and Development at Llano High School in Llano, TX.
 
-Here are some ideas to get you started:
+### Education
+- Bachelor of Science in History from Howard Payne University
+- Master of Arts in English from National University
+- Master of Education in Curriculum and Instruction with a specialization in Educational Technology Leadership from Concordia University - Nebraska
+- Master of Arts in Language and Liturature with a concentration in Tolkien Studies from Signum University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Teacher Certifications
+- Secondary Social Studies Composite (6-12)
+- Secondary English Language Arts (6-12)
+- Theatre (EC-12)
+- ESL Supplemental (EC-12)
+- Technology Education (6-12)
